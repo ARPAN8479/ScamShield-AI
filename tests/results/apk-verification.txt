@@ -1,0 +1,39 @@
+Matched packaged asset PHISHING-LICENSE.txt 1250
+Matched packaged asset domains.bin 6291744
+Matched packaged asset model.ssm 344504
+Matched packaged asset sha256.txt 1040
+Matched packaged asset suffix.dat 352560
+package: name='in.scamshield.ai' versionCode='2' versionName='0.1.1-files' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+package: in.scamshield.ai
+uses-permission: name='android.permission.POST_NOTIFICATIONS'
+uses-permission: name='android.permission.RECEIVE_BOOT_COMPLETED'
+uses-permission: name='android.permission.WAKE_LOCK'
+uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+uses-permission: name='android.permission.FOREGROUND_SERVICE'
+permission: in.scamshield.ai.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+uses-permission: name='in.scamshield.ai.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
+
+Verified non-debuggable manifest
+Verified Files edition. No notification reader, accessibility service, SMS access, broad storage access, broad package query or uninstall request.
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=ScamShield AI Files, O=ARPAN8479
+Signer #1 certificate SHA-256 digest: 951c89d2562c4a795410ab0329ec2a71a106f041789dfa6233da3eea0c89a1c2
+Signer #1 certificate SHA-1 digest: d9241efc94f68a6b6bb50b9b12f31882277b2f71
+Signer #1 certificate MD5 digest: 3ef0d9822233a375f6b13dc595b46cc3
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: 392a18397fb25637a7c7546fb822173f95660ac346f7d4c88a2928936b18b90e
+Signer #1 public key SHA-1 digest: 765e2173239d3aed30ffd7a762a5e393c8c23dcc
+Signer #1 public key MD5 digest: 90ee0e0751192add4458372a6c62b35f
+
+
+ZIP integrity, asset equality, manifest, signature and alignment checks passed
+SHA-256 3cafd52891534c3f901c7e32ea1e5ee4a32acd4ad9fb14039c46f528d4793cce
+Release variant. No debuggable flag.

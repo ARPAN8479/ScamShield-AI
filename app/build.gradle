@@ -1,0 +1,46 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+    id 'org.jetbrains.kotlin.plugin.compose'
+}
+android {
+    namespace 'in.scamshield.ai'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'in.scamshield.ai'
+        minSdk 28
+        targetSdk 35
+        versionCode 2
+        versionName '0.1.1-files'
+    }
+    buildFeatures { compose true }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions { jvmTarget = '17' }
+    testOptions {
+        unitTests.includeAndroidResources = true
+        unitTests.all {
+            maxHeapSize = '1700m'
+            jvmArgs '-XX:TieredStopAtLevel=1'
+            // Robolectric creates its download lock before it populates the Maven cache.
+            def testHome = project.layout.buildDirectory.dir('test-home').get().asFile
+            doFirst { testHome.mkdirs() }
+            systemProperty 'user.home', testHome.absolutePath
+            System.properties.findAll { key, value -> key.startsWith('https.proxy') || key.startsWith('javax.net.ssl') }.each { k,v -> systemProperty k,v }
+            systemProperty 'robolectric.dependency.repo.url','https://repo.maven.apache.org/maven2'
+        }
+    }
+}
+dependencies {
+    implementation 'androidx.activity:activity-compose:1.10.1'
+    implementation "androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7"
+    implementation 'androidx.compose.material3:material3:1.3.2'
+    implementation 'androidx.compose.material:material-icons-core:1.7.8'
+    implementation 'androidx.work:work-runtime-ktx:2.10.1'
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.1'
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.14.1'
+    testImplementation 'androidx.work:work-testing:2.10.1'
+}

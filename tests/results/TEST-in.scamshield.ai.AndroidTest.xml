@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="in.scamshield.ai.AndroidTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-12-14T10:32:19" hostname="c4c58eb7d877" time="22.648">
+  <properties/>
+  <testcase name="databaseAndCounters" classname="in.scamshield.ai.AndroidTest" time="13.201"/>
+  <testcase name="offlineManifest" classname="in.scamshield.ai.AndroidTest" time="0.145"/>
+  <testcase name="lifecycle" classname="in.scamshield.ai.AndroidTest" time="7.203"/>
+  <testcase name="privateQuarantine" classname="in.scamshield.ai.AndroidTest" time="0.077"/>
+  <testcase name="onboarding" classname="in.scamshield.ai.AndroidTest" time="0.32"/>
+  <testcase name="builtInParser" classname="in.scamshield.ai.AndroidTest" time="0.326"/>
+  <testcase name="fileWarningsRequireOptIn" classname="in.scamshield.ai.AndroidTest" time="0.306"/>
+  <testcase name="disabledWorker" classname="in.scamshield.ai.AndroidTest" time="0.094"/>
+  <testcase name="denyRemovalWithoutConfirmation" classname="in.scamshield.ai.AndroidTest" time="0.057"/>
+  <testcase name="bootSchedulesOnlyWhenEnabled" classname="in.scamshield.ai.AndroidTest" time="0.498"/>
+  <testcase name="privateCopyRequiresOptInAndKnownHash" classname="in.scamshield.ai.AndroidTest" time="0.193"/>
+  <testcase name="fullScanWithoutFolders" classname="in.scamshield.ai.AndroidTest" time="0.223"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+]]></system-err>
+</testsuite>

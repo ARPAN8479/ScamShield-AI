@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="in.scamshield.ai.EngineTest" tests="18" skipped="0" failures="0" errors="0" timestamp="2026-12-14T10:32:46" hostname="c4c58eb7d877" time="0.186">
+  <properties/>
+  <testcase name="malformed" classname="in.scamshield.ai.EngineTest" time="0.08"/>
+  <testcase name="suffixes" classname="in.scamshield.ai.EngineTest" time="0.001"/>
+  <testcase name="english" classname="in.scamshield.ai.EngineTest" time="0.012"/>
+  <testcase name="safeFixture" classname="in.scamshield.ai.EngineTest" time="0.005"/>
+  <testcase name="traversalBomb" classname="in.scamshield.ai.EngineTest" time="0.027"/>
+  <testcase name="riskFixture" classname="in.scamshield.ai.EngineTest" time="0.005"/>
+  <testcase name="noMessageTextStored" classname="in.scamshield.ai.EngineTest" time="0.003"/>
+  <testcase name="brandsAndRedirects" classname="in.scamshield.ai.EngineTest" time="0.004"/>
+  <testcase name="combined" classname="in.scamshield.ai.EngineTest" time="0.001"/>
+  <testcase name="pythonParity" classname="in.scamshield.ai.EngineTest" time="0.013"/>
+  <testcase name="hindi" classname="in.scamshield.ai.EngineTest" time="0.001"/>
+  <testcase name="mixed" classname="in.scamshield.ai.EngineTest" time="0.001"/>
+  <testcase name="listLookup" classname="in.scamshield.ai.EngineTest" time="0.0"/>
+  <testcase name="candidateStability" classname="in.scamshield.ai.EngineTest" time="0.015"/>
+  <testcase name="permissionRevocation" classname="in.scamshield.ai.EngineTest" time="0.001"/>
+  <testcase name="goodLinks" classname="in.scamshield.ai.EngineTest" time="0.004"/>
+  <testcase name="corruptAndOversize" classname="in.scamshield.ai.EngineTest" time="0.003"/>
+  <testcase name="safeBank" classname="in.scamshield.ai.EngineTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

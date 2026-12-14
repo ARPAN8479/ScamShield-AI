@@ -1,0 +1,35 @@
+The following manifests and signatures were read from the supplied test fixtures. Neither APK was installed or executed.
+tests/clean.apk
+9d7272418121d92e2e6796fa65d1004a80418513cb2a028053b37a77f6e1ff44  tests/clean.apk
+package: org.example.scamshield.clean
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+AndroidManifest.xml
+resources.arsc
+META-INF/FIXTURE.SF
+META-INF/FIXTURE.RSA
+META-INF/MANIFEST.MF
+tests/warning.apk
+818287ea1937050c220edae6e917d78f901f3a5f36ceae79549fef167f8e8403  tests/warning.apk
+package: org.example.scamshield.warning
+uses-permission: name='android.permission.READ_SMS'
+uses-permission: name='android.permission.SYSTEM_ALERT_WINDOW'
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+AndroidManifest.xml
+resources.arsc
+META-INF/FIXTURE.SF
+META-INF/FIXTURE.RSA
+META-INF/MANIFEST.MF
