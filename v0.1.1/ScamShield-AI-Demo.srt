@@ -1,0 +1,195 @@
+1
+00:00:00,000 --> 00:00:04,250
+Someone sends you an Android app
+on WhatsApp. Would you install it?
+
+2
+00:00:04,250 --> 00:00:09,042
+Scammers can disguise a fake
+banking app as an urgent update.
+
+3
+00:00:09,042 --> 00:00:10,750
+Here’s how to check the message,
+
+4
+00:00:10,750 --> 00:00:13,542
+the link, and the file
+before you decide.
+
+5
+00:00:13,542 --> 00:00:17,625
+The Files edition runs offline.
+You choose what to scan.
+
+6
+00:00:17,625 --> 00:00:21,292
+On the dashboard, tap Message,
+then try the sample.
+
+7
+00:00:21,292 --> 00:00:24,208
+It says your bank account
+will be suspended today
+
+8
+00:00:24,208 --> 00:00:27,042
+unless you install a KYC app.
+
+9
+00:00:27,042 --> 00:00:28,625
+Tap Analyze message.
+
+10
+00:00:28,625 --> 00:00:32,833
+The app flags the deadline and
+the request to install software.
+
+11
+00:00:32,833 --> 00:00:37,167
+The score is a risk rating.
+It isn’t a percentage chance of fraud.
+
+12
+00:00:37,167 --> 00:00:39,417
+The attachment is still unverified.
+
+13
+00:00:39,417 --> 00:00:43,083
+Checking the text can’t tell you
+what’s inside the file.
+
+14
+00:00:43,083 --> 00:00:44,958
+Back on the dashboard, tap Link.
+
+15
+00:00:44,958 --> 00:00:47,375
+Paste the address without opening it.
+
+16
+00:00:47,375 --> 00:00:49,125
+Here’s a fictional example.
+
+17
+00:00:49,125 --> 00:00:52,042
+The letters SBI appear
+right at the front.
+
+18
+00:00:52,042 --> 00:00:55,792
+But look at the actual domain.
+It’s example.test.
+
+19
+00:00:55,792 --> 00:00:58,833
+ScamShield flags possible impersonation.
+
+20
+00:00:58,833 --> 00:01:02,083
+It checks the address
+without visiting the site.
+
+21
+00:01:02,083 --> 00:01:06,917
+Now for the attachment.
+Tap APK and choose the saved file.
+
+22
+00:01:06,917 --> 00:01:10,292
+For this demo, I’m using
+two harmless test files.
+
+23
+00:01:10,292 --> 00:01:12,958
+Neither contains executable code.
+
+24
+00:01:12,958 --> 00:01:15,792
+The first requests
+no sensitive permissions.
+
+25
+00:01:15,792 --> 00:01:18,833
+Its score is low,
+but that’s no guarantee.
+
+26
+00:01:18,833 --> 00:01:21,708
+The second asks for access
+to text messages
+
+27
+00:01:21,708 --> 00:01:24,333
+and permission to draw over other apps.
+
+28
+00:01:24,333 --> 00:01:29,333
+That combination raises a warning.
+It doesn’t prove the app is malware.
+
+29
+00:01:29,333 --> 00:01:32,667
+Scroll down and tap
+Isolate a private copy.
+
+30
+00:01:32,667 --> 00:01:37,042
+The copy goes into Quarantine.
+The original stays where it was.
+
+31
+00:01:37,042 --> 00:01:38,542
+To remove the original,
+
+32
+00:01:38,542 --> 00:01:42,833
+check its location in Files
+or the chat where you received it.
+
+33
+00:01:42,833 --> 00:01:47,500
+For regular checks, open Manage access
+and allow security alerts.
+
+34
+00:01:47,500 --> 00:01:51,667
+Tap Add monitored folder,
+then choose a folder you control.
+
+35
+00:01:51,667 --> 00:01:53,792
+Turn on automatic folder scans.
+
+36
+00:01:53,792 --> 00:01:57,333
+Android schedules checks
+about every thirty minutes.
+
+37
+00:01:57,333 --> 00:01:58,750
+They can be delayed.
+
+38
+00:01:58,750 --> 00:02:02,208
+For an immediate check,
+use the APK scanner.
+
+39
+00:02:02,208 --> 00:02:04,917
+Open History to review earlier findings.
+
+40
+00:02:04,917 --> 00:02:08,125
+Use Show flagged only
+to narrow the list.
+
+41
+00:02:08,125 --> 00:02:10,458
+If a message pressures you to act, pause.
+
+42
+00:02:10,458 --> 00:02:13,917
+Contact your bank through
+a number you already trust.
+

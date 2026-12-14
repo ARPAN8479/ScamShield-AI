@@ -1,0 +1,4 @@
+*.apk binary
+*.mp4 binary
+*.txt text eol=lf
+*.srt text eol=lf
