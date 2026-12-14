@@ -1,0 +1,32 @@
+name: Attach verified v0.1.1 preview files
+on:
+  push:
+    branches: [downloads]
+    paths: ['.github/workflows/attach-v0.1.1.yml']
+permissions:
+  contents: write
+jobs:
+  attach:
+    if: github.repository == 'ARPAN8479/ScamShield-AI'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify the four public files at the reviewed commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          base="https://raw.githubusercontent.com/ARPAN8479/ScamShield-AI/f67c7046e6b62b85bf6ac90eea8eb08b929751bb/v0.1.1"
+          for filename in SHA256SUMS.txt ScamShield-AI-Files-v0.1.1.apk ScamShield-AI-Demo.mp4 ScamShield-AI-Demo.srt
+          do
+            curl --fail --location --silent --show-error --retry 3 "$base/$filename" --output "$filename"
+          done
+          echo 'edd7508aeeaa03c4bb9fae708daebe601ac0267275d59b4fdcdabe2cf121c7e3  SHA256SUMS.txt' | sha256sum -c -
+          sha256sum -c SHA256SUMS.txt
+      - name: Attach only to the existing draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(gh release view v0.1.1 --repo "$GITHUB_REPOSITORY" --json isDraft --jq .isDraft)" = true
+          gh release upload v0.1.1 --repo "$GITHUB_REPOSITORY" SHA256SUMS.txt ScamShield-AI-Files-v0.1.1.apk ScamShield-AI-Demo.mp4 ScamShield-AI-Demo.srt
